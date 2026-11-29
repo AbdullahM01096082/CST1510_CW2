@@ -1,0 +1,2 @@
+alice,$2b$12$0IZZBC4/5YQewlEntJU.len1tLUSuCa/bDje9G96OEKT7AlFa.kju
+Muhammad Ali,$2b$12$DyR98d/DEiYCHxarHXddduQZuryNGaI8ZivJz7Eh8mLnE3AFxm4Le
