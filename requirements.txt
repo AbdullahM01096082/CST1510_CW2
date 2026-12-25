@@ -1,0 +1,7 @@
+brcypt
+streamlit
+pandas
+sqlite3
+pathlib
+requests
+time

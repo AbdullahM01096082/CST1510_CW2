@@ -52,10 +52,10 @@ def add_record(conn, values):
     """INSERT one row. 'values' is a dictionary {column: value}."""
     for column in values:
         _check_column(conn, column)
-    names = ", ".join(values)
+    names = ", ".join(f'"{col}"' for col in values.keys())
     marks = ", ".join("?" for _ in values)
     cur = conn.cursor()
-    cur.execute(f"INSERT INTO {TABLE} ({names}) VALUES ({marks})", tuple(values.values()))
+    cur.execute(f"INSERT INTO {TABLE} ({names}) VALUES ({marks})", tuple(values.values()))    
     conn.commit()
 
 
